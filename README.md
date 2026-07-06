@@ -92,7 +92,7 @@ Autonomous agent for automated website accessibility auditing against WCAG 2.1 s
 I'm always interested in discussing ML, AI applications, or potential collaborations.
 
 - 📧 **Email:** [munaxa.tm@gmail.com](mailto:munaxa.tm@gmail.com)
-- 🔗 **LinkedIn:** [Munaza Tariq](https://linkedin.com/in/munazatariq)
+- 🔗 **LinkedIn:** [Munaza Tariq](https://www.linkedin.com/in/munaza-tariq-b3a392318/)
 - 🐙 **GitHub:** [@munazat](https://github.com/munazat)
 
 ---
