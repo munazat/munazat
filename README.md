@@ -74,13 +74,6 @@ Autonomous agent for automated website accessibility auditing against WCAG 2.1 s
 
 ---
 
-## 📊 Stats & Activity
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=munazat&show_icons=true&theme=github_light&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=munazat&layout=compact&theme=github_light)
-
----
 
 ## 🎓 Expertise Areas
 
@@ -110,7 +103,3 @@ I'm always interested in discussing ML, AI applications, or potential collaborat
 - Multi-agent systems for autonomous decision-making
 - Production ML pipelines and deployment
 - Multilingual NLP and language-specific models
-
----
-
-**Last Updated:** January 2025 | ⭐ If you find any of my projects useful, please consider starring them!
