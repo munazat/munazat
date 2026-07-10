@@ -70,7 +70,7 @@ Medical imaging AI system using Vision Transformers for pneumonia detection from
 ### ♿ [WCAG Accessibility Audit Agent](https://github.com/munazat/Autonomous-WCAG-Accessibility-Audit-Agent)
 Autonomous agent for automated website accessibility auditing against WCAG 2.1 standards. Generates detailed reports and remediation guidance.
 
-**Tech:** Web Automation, Accessibility, Python, Agents | **Status:** Production-Ready
+**Tech:** Web Automation, Accessibility, Python, Agents | **Status:** Ongoing
 
 ---
 
