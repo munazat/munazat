@@ -1,105 +1,44 @@
-# Munaza Tariq
+<img src="assets/hero.svg" width="100%" alt="Munaza Tariq. I build AI that handles messy, real-life data, and I publish where it fails too. A panel shows three messages scored by UrduStack: a friendly message 0.02, a job scam 0.99, a disguised scam 0.64.">
 
-**AI & ML Engineer | NLP Specialist | Computer Vision | Autonomous Systems**
+Shops export broken files. People type in three languages at once. Scammers write `f33` instead of `fee`.
+I build tools for that kind of data: scam detection for Pakistani text, customer analytics for online shops, and agents that check their own work.
 
-I build intelligent systems that push the boundaries of Natural Language Processing, Computer Vision, and autonomous computing. Specializing in transformer architectures, multi-agent systems, and production-ready ML pipelines.
+**[Portfolio](https://munazat.github.io/)** &nbsp;·&nbsp; **[Try BloomStake in 90 seconds](https://stake-to-bloom.munaxa-tm.workers.dev/demo)** (no sign-up) &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/munaza-tariq-b3a392318/)** &nbsp;·&nbsp; **[Email](mailto:munaxa.tm@gmail.com)**
 
----
+## Projects
 
-## 🎯 What I Do
+<p align="center">
+<a href="https://github.com/munazat/Ecommerce-Intelligence-Hub"><img src="assets/card-hub.svg" width="410" alt="Ecommerce Intelligence Hub: tells an online shop which customers are leaving, and which are worth a message."></a>
+<a href="https://github.com/munazat/UrduStack"><img src="assets/card-urdustack.svg" width="410" alt="UrduStack: catches scams and abuse in Roman Urdu, Urdu and English, even when disguised."></a>
+<a href="https://github.com/munazat/Stake-To-Bloom"><img src="assets/card-bloomstake.svg" width="410" alt="BloomStake: bet on your own habit for seven days. Show proof daily and a garden grows."></a>
+<a href="https://github.com/munazat/QissaGo-AI-Powered-Travel-Guide"><img src="assets/card-qissago.svg" width="410" alt="QissaGo: chat about your trip and get three ranked day-by-day plans."></a>
+<a href="https://github.com/munazat/Autonomous-WCAG-Accessibility-Audit-Agent"><img src="assets/card-wcag.svg" width="410" alt="Accessibility Agent: finds what blocks disabled users on a site, writes the fix, then checks its own fix."></a>
+<a href="https://github.com/munazat/CongestAgent"><img src="assets/card-congest.svg" width="410" alt="CongestAgent: spots a jammed network link and moves traffic to a free path in about 2.4 seconds."></a>
+</p>
 
-- 🤖 **NLP & LLMs** — Document processing, entity recognition, RAG systems, multilingual NLP
-- 👁️ **Computer Vision** — Medical imaging, Vision Transformers, efficient deep learning
-- 🚁 **Autonomous Systems** — Fleet optimization, pathfinding, real-time simulation
-- 🔧 **ML Engineering** — Scalable pipelines, deployment, optimization
+## Check my numbers
 
----
+Each result links to the page or file it comes from. The last column is what I would tell you in a meeting anyway.
 
-## 🛠️ Tech Stack
+| Project | Result | Where it falls short |
+|---|---|---|
+| **Ecommerce Intelligence Hub** | On a second real shop it had never seen, predicted 90-day sales were [0.77 to 1.11 times](https://github.com/munazat/Ecommerce-Intelligence-Hub/blob/main/reports/transfer_cdnow.json) what really happened | The £7.1k profit on the card assumes 15% of at-risk and 5% of lapsed customers come back. A real campaign has to confirm that |
+| **UrduStack** | [89.7% correct](https://github.com/munazat/UrduStack/blob/main/tests/eval_results_full_t0.4.csv) on 107 messages | Small test set written by our own team. It missed 8 bad messages and wrongly flagged 3 good ones |
+| **BloomStake** | Real PayPal sandbox payments, listed on a [public audit page](https://stake-to-bloom.munaxa-tm.workers.dev/audit) | Test money only. Payouts and refunds are tested in code, not yet run live |
+| **CongestAgent** | Delay fell from [295 ms to 45 ms](https://github.com/munazat/CongestAgent#results-at-a-glance) in a lab network | A simple fixed rule did almost as well (46 ms) |
+| **Pneumonia X-ray model** | [94.9% of pneumonia cases caught](https://github.com/munazat/Efficient-Pneumonia-Detection-Using-Vision-Transformer/blob/main/results/improved_metrics.json) while training 84% fewer parameters | 89.9% overall accuracy, and 43 of 234 healthy scans wrongly flagged. Research only, not for medical use |
 
-**Languages & Frameworks:**
-![Python](https://img.shields.io/badge/Python-3.8+-blue?style=flat-square&logo=python)
-![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-orange?style=flat-square&logo=pytorch)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-2.0+-green?style=flat-square&logo=tensorflow)
-![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange?style=flat-square&logo=jupyter)
+## More work
 
-**ML & NLP:**
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Transformers-yellow?style=flat-square)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-blue?style=flat-square)
-![Pandas](https://img.shields.io/badge/Pandas-Data-purple?style=flat-square)
-![OpenAI](https://img.shields.io/badge/OpenAI-API-green?style=flat-square)
+- **[Urdu language pipeline](https://github.com/munazat/Urdu_News_Neural_NLP_Pipeline)**: word vectors, grammar tagging, name finding and topic sorting for BBC Urdu news, with the Transformer written from scratch
+- **[Review explainer](https://github.com/munazat/review-explainer-rag)**: reads Amazon reviews, finds similar ones and explains the rating, with no ready-made Transformer parts
+- **[Pneumonia X-ray model](https://github.com/munazat/Efficient-Pneumonia-Detection-Using-Vision-Transformer)**: Vision Transformer tuned with most layers frozen
+- **[Drone delivery simulator](https://github.com/munazat/Autonomous-Drone-Simulation_AI-Pipeline)**: route planning around no-fly zones on a city grid
+- **[Meeting notes tool](https://github.com/munazat/AI-Integrated-Scheduling-Notes-Tool)**: turns calendar events and rough notes into decisions and to-dos
+- **[Event management platform](https://github.com/munazat/Database-Project-Fullstack-Event-Management-System-Nodejs)**: registrations, sponsors and payments on Node.js and MySQL
 
-**Deployment & Tools:**
-![Streamlit](https://img.shields.io/badge/Streamlit-Web%20Apps-red?style=flat-square)
-![FastAPI](https://img.shields.io/badge/FastAPI-REST%20APIs-green?style=flat-square)
-![Docker](https://img.shields.io/badge/Docker-Containerization-blue?style=flat-square)
-![Git](https://img.shields.io/badge/Git-Version%20Control-black?style=flat-square)
+**Tools I use most:** Python, PyTorch, Hugging Face, LightGBM, DuckDB, FastAPI, LangGraph, Streamlit, TypeScript, React, Docker
 
----
+<sub>Built with others: UrduStack and BloomStake with <a href="https://github.com/Shahoud867">Shahoud Shahid</a>, QissaGo with Dania Waseem and Wajeeha Khalid, the X-ray model with Amaim Anwar and Areeba Arshad, the drone simulator with Amaim Anwar, Dania Waseem and Taiba Tariq.</sub>
 
-## 📌 Featured Projects
-
-### 🚁 [Autonomous Drone Simulation & AI Pipeline](https://github.com/munazat/Autonomous-Drone-Simulation_AI-Pipeline)
-End-to-end AI system for multi-drone fleet simulation with pathfinding, collision avoidance, and anomaly detection. Features real-time visualization and optimization algorithms.
-
-**Tech:** Python, Simulation, Pathfinding, Streamlit | **Status:** ⭐ Production-Ready
-
----
-
-### 📰 [Urdu News NLP Pipeline](https://github.com/munazat/Urdu_News_Neural_NLP_Pipeline)
-Neural NLP pipeline for Urdu language news processing. Includes text classification, entity recognition, and intelligent summarization using transformer models.
-
-**Tech:** NLP, Transformers, Hugging Face, Urdu Language | **Status:** Complete
-
----
-
-### 🔄 [Urdu News RAG System](https://github.com/munazat/Urdu-News-Transformer-RAG-Pipeline)
-Retrieval-Augmented Generation (RAG) pipeline combining semantic search with LLMs for intelligent Q&A over Urdu news documents.
-
-**Tech:** RAG, LLMs, Vector DB, Semantic Search | **Status:** Active Development
-
----
-
-### 🫁 [Pneumonia Detection with Vision Transformers](https://github.com/munazat/Efficient-Pneumonia-Detection-Using-Vision-Transformer)
-Medical imaging AI system using Vision Transformers for pneumonia detection from chest X-rays. Achieves 94.2% accuracy with efficient inference.
-
-**Tech:** Computer Vision, Vision Transformers, Medical AI, TensorFlow | **Status:** Complete
-
----
-
-### ♿ [WCAG Accessibility Audit Agent](https://github.com/munazat/Autonomous-WCAG-Accessibility-Audit-Agent)
-Autonomous agent for automated website accessibility auditing against WCAG 2.1 standards. Generates detailed reports and remediation guidance.
-
-**Tech:** Web Automation, Accessibility, Python, Agents | **Status:** Ongoing
-
----
-
-
-## 🎓 Expertise Areas
-
-| Area | Level | Key Projects |
-|------|-------|--------------|
-| **NLP & LLMs** | 🟢 Advanced | Urdu News Pipeline, RAG System |
-| **Computer Vision** | 🟢 Advanced | Pneumonia Detection, Vision Transformers |
-| **Autonomous Systems** | 🟢 Advanced | Drone Simulation, Fleet Optimization |
-| **ML Engineering** | 🟢 Advanced | Pipelines, Deployment, Optimization |
-| **Python & Software Design** | 🟢 Advanced | All projects |
-
----
-
-## 💬 Let's Connect
-
-I'm always interested in discussing ML, AI applications, or potential collaborations.
-
-- 📧 **Email:** [munaxa.tm@gmail.com](mailto:munaxa.tm@gmail.com)
-- 🔗 **LinkedIn:** [Munaza Tariq](https://www.linkedin.com/in/munaza-tariq-b3a392318/)
-- 🐙 **GitHub:** [@munazat](https://github.com/munazat)
-
----
-
-## 📝 Recent Focus
-
-- Transformer-based architectures and efficient vision models
-- Multi-agent systems for autonomous decision-making
-- Production ML pipelines and deployment
-- Multilingual NLP and language-specific models
+<sub>The borders are inspired by Pakistani truck art. The scores in the banner come from <a href="https://github.com/munazat/UrduStack/blob/main/tests/adversarial_results_model.csv">this test file</a>.</sub>
