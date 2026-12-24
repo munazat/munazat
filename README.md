@@ -1,20 +1,20 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Munaza Tariq. I build AI for messy, real-life data. Language AI, retail analytics, and agents that check their own work.">
+<img src="assets/hero.svg" width="100%" alt="Munaza Tariq. I build AI for messy, real-life data. Machine learning, NLP and LLMs, data science, full-stack AI apps.">
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&duration=3200&pause=1200&color=9B7FD1&center=true&vCenter=true&width=640&lines=Language+AI+for+Urdu+and+Roman+Urdu;Customer+analytics+for+online+shops;Agents+that+check+their+own+work;I+publish+where+my+models+fail+too" alt="Language AI for Urdu and Roman Urdu. Customer analytics for online shops. Agents that check their own work. I publish where my models fail too.">
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=22&duration=3200&pause=1200&color=6E58C0&center=true&vCenter=true&width=680&lines=Machine+learning+and+deep+learning;NLP+and+LLM+apps,+in+English+and+Urdu;Data+science+and+analytics;AI+agents+and+full-stack+products;I+publish+where+my+models+fail+too" alt="Machine learning and deep learning. NLP and LLM apps, in English and Urdu. Data science and analytics. AI agents and full-stack products. I publish where my models fail too.">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-munazat.github.io-E7E0FB?style=for-the-badge&labelColor=FBF7FF&logo=googlechrome&logoColor=7C6BC4)](https://munazat.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-FBE1E8?style=for-the-badge&labelColor=FDF3F5&logo=linkedin&logoColor=B4466B)](https://www.linkedin.com/in/munaza-tariq-b3a392318/)
-[![Email](https://img.shields.io/badge/Email-Say_hello-DDF2E9?style=for-the-badge&labelColor=F3FBF7&logo=gmail&logoColor=2F8F6A)](mailto:munaxa.tm@gmail.com)
-[![Try BloomStake](https://img.shields.io/badge/Try_BloomStake-90_seconds-FFF1CF?style=for-the-badge&labelColor=FFFAEE)](https://stake-to-bloom.munaxa-tm.workers.dev/demo)
+[![Portfolio](https://img.shields.io/badge/Portfolio-munazat.github.io-6E58C0?style=for-the-badge&labelColor=E3DAFB&logo=googlechrome&logoColor=5E4BB0)](https://munazat.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-A3426A?style=for-the-badge&labelColor=FBDCE5&logo=linkedin&logoColor=A3426A)](https://www.linkedin.com/in/munaza-tariq-b3a392318/)
+[![Email](https://img.shields.io/badge/Email-Say_hello-1F7051?style=for-the-badge&labelColor=D8F0E6&logo=gmail&logoColor=1F7051)](mailto:munaxa.tm@gmail.com)
+[![Try BloomStake](https://img.shields.io/badge/Try_BloomStake-90_seconds-8A5510?style=for-the-badge&labelColor=FFEDC7)](https://stake-to-bloom.munaxa-tm.workers.dev/demo)
 
-<img src="https://komarev.com/ghpvc/?username=munazat&label=Profile+views&color=c9b8f2&style=flat-square" alt="Profile views">
+<img src="https://komarev.com/ghpvc/?username=munazat&label=Profile+views&color=6E58C0&style=flat-square" alt="Profile views">
 
 </div>
 
-Shops export broken files. People type in three languages at once.
-I build tools for that kind of data: language AI for Urdu and Roman Urdu, customer analytics for online shops, and agents that check their own work.
+I'm an AI engineer. I work across machine learning, deep learning, NLP and LLMs, data science and full-stack apps, and I like problems where the data is messy and the result has to hold up in the real world.
+Every result below links to the file it comes from, and I write down where each project falls short.
 
 ## Projects
 
