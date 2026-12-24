@@ -2,19 +2,32 @@
 
 <img src="assets/hero.svg" width="100%" alt="Munaza Tariq. I build AI for messy, real-life data. Machine learning, NLP and LLMs, data science, full-stack AI apps.">
 
-<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=22&duration=3200&pause=1200&color=6E58C0&center=true&vCenter=true&width=680&lines=Machine+learning+and+deep+learning;NLP+and+LLM+apps,+in+English+and+Urdu;Data+science+and+analytics;AI+agents+and+full-stack+products;I+publish+where+my+models+fail+too" alt="Machine learning and deep learning. NLP and LLM apps, in English and Urdu. Data science and analytics. AI agents and full-stack products. I publish where my models fail too.">
+<img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=700&size=22&duration=3200&pause=1200&color=6E58C0&center=true&vCenter=true&width=680&lines=Machine+learning+and+deep+learning;NLP,+LLMs+and+RAG;Data+science+and+analytics;AI+agents+and+automation;Full-stack+AI+products" alt="Machine learning and deep learning. NLP, LLMs and RAG. Data science and analytics. AI agents and automation. Full-stack AI products.">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-munazat.github.io-6E58C0?style=for-the-badge&labelColor=E3DAFB&logo=googlechrome&logoColor=5E4BB0)](https://munazat.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-A3426A?style=for-the-badge&labelColor=FBDCE5&logo=linkedin&logoColor=A3426A)](https://www.linkedin.com/in/munaza-tariq-b3a392318/)
 [![Email](https://img.shields.io/badge/Email-Say_hello-1F7051?style=for-the-badge&labelColor=D8F0E6&logo=gmail&logoColor=1F7051)](mailto:munaxa.tm@gmail.com)
-[![Try BloomStake](https://img.shields.io/badge/Try_BloomStake-90_seconds-8A5510?style=for-the-badge&labelColor=FFEDC7)](https://stake-to-bloom.munaxa-tm.workers.dev/demo)
 
 <img src="https://komarev.com/ghpvc/?username=munazat&label=Profile+views&color=6E58C0&style=flat-square" alt="Profile views">
 
 </div>
 
 I'm an AI engineer. I work across machine learning, deep learning, NLP and LLMs, data science and full-stack apps, and I like problems where the data is messy and the result has to hold up in the real world.
-Every result below links to the file it comes from, and I write down where each project falls short.
+I take a model from raw data to a working product: cleaning, training, testing it properly, then shipping it behind an API or an app.
+
+## Skills
+
+| Area | What I use |
+|---|---|
+| **Machine learning & deep learning** | PyTorch, scikit-learn, LightGBM, Vision Transformers, BiLSTM-CRF, survival analysis, forecasting, Optuna, MLflow |
+| **NLP & LLMs** | Hugging Face Transformers, fine-tuning with LoRA (PEFT), sentence embeddings, RAG with FAISS and ChromaDB, LangChain, LangGraph, Gemini and OpenAI APIs |
+| **Data science & analytics** | pandas, NumPy, SQL, DuckDB, statsmodels, data validation, customer segmentation, churn and lifetime value, Plotly, Matplotlib, Seaborn, Streamlit dashboards |
+| **AI agents & automation** | Multi-step agents with LangGraph, tool use, self-checking loops, browser automation with Playwright |
+| **Software engineering** | Python, TypeScript, FastAPI, React, Next.js, NestJS, Node.js, Express, Supabase, MySQL, Tailwind, Docker, pytest, Vitest |
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,fastapi,docker,ts,react,nextjs,nestjs,nodejs,mysql,supabase,tailwind&theme=light" alt="Python, PyTorch, scikit-learn, FastAPI, Docker, TypeScript, React, Next.js, NestJS, Node.js, MySQL, Supabase, Tailwind">
+</p>
 
 ## Projects
 
@@ -29,15 +42,15 @@ Every result below links to the file it comes from, and I write down where each 
 
 ## Check my numbers
 
-Each result links to the page or file it comes from. The last column is what I would tell you in a meeting anyway.
+Each result links to the page or file it comes from.
 
-| Project | Result | Where it falls short |
-|---|---|---|
-| **Ecommerce Intelligence Hub** | On a second real shop it had never seen, predicted 90-day sales were [0.77 to 1.11 times](https://github.com/munazat/Ecommerce-Intelligence-Hub/blob/main/reports/transfer_cdnow.json) what really happened | The £7.1k profit on the card assumes 15% of at-risk and 5% of lapsed customers come back. A real campaign has to confirm that |
-| **UrduStack** | [89.7% correct](https://github.com/munazat/UrduStack/blob/main/tests/eval_results_full_t0.4.csv) on 107 messages | Small test set written by our own team. It missed 8 bad messages and wrongly flagged 3 good ones |
-| **BloomStake** | Real PayPal sandbox payments, listed on a [public audit page](https://stake-to-bloom.munaxa-tm.workers.dev/audit) | Test money only. Payouts and refunds are tested in code, not yet run live |
-| **CongestAgent** | Delay fell from [295 ms to 45 ms](https://github.com/munazat/CongestAgent#results-at-a-glance) in a lab network | A simple fixed rule did almost as well (46 ms) |
-| **Pneumonia X-ray model** | [94.9% of pneumonia cases caught](https://github.com/munazat/Efficient-Pneumonia-Detection-Using-Vision-Transformer/blob/main/results/improved_metrics.json) while training 84% fewer parameters | 89.9% overall accuracy, and 43 of 234 healthy scans wrongly flagged. Research only, not for medical use |
+| Project | Result |
+|---|---|
+| **Ecommerce Intelligence Hub** | On a second real shop it had never seen, predicted 90-day sales were [0.77 to 1.11 times](https://github.com/munazat/Ecommerce-Intelligence-Hub/blob/main/reports/transfer_cdnow.json) what really happened |
+| **UrduStack** | [89.7% correct](https://github.com/munazat/UrduStack/blob/main/tests/eval_results_full_t0.4.csv) on 107 messages |
+| **BloomStake** | Real PayPal sandbox payments, listed on a [public audit page](https://stake-to-bloom.munaxa-tm.workers.dev/audit) |
+| **CongestAgent** | Delay fell from [295 ms to 45 ms](https://github.com/munazat/CongestAgent#results-at-a-glance) in a lab network |
+| **Pneumonia X-ray model** | [94.9% of pneumonia cases caught](https://github.com/munazat/Efficient-Pneumonia-Detection-Using-Vision-Transformer/blob/main/results/improved_metrics.json) while training 84% fewer parameters |
 
 ## More work
 
@@ -55,13 +68,5 @@ Each result links to the page or file it comes from. The last column is what I w
 </p>
 
 </details>
-
-## Tools I use
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=py,pytorch,sklearn,fastapi,docker,ts,react,nextjs,nestjs,nodejs,mysql,supabase&theme=light" alt="Python, PyTorch, scikit-learn, FastAPI, Docker, TypeScript, React, Next.js, NestJS, Node.js, MySQL, Supabase">
-</p>
-
-Also: Hugging Face, LightGBM, DuckDB, LangGraph, Streamlit
 
 <sub>Built with others: UrduStack and BloomStake with <a href="https://github.com/Shahoud867">Shahoud Shahid</a>, QissaGo with Dania Waseem and Wajeeha Khalid, the X-ray model with Amaim Anwar and Areeba Arshad, the drone simulator with Amaim Anwar, Dania Waseem and Taiba Tariq.</sub>
